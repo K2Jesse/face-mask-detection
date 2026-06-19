@@ -1,0 +1,12 @@
+**/*.pth
+**/*.pt
+**/*.npy
+data/
+Mask-Wearing-1/
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+results/
+.ipynb_checkpoints/
